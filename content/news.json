@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-11-19",
+    "stories": [
+      {
+        "title": "Adecco Group survey of 40,500 workers: people involved in redesigning their own work are far more willing to adapt",
+        "source": "The Adecco Group",
+        "url": "https://www.adeccogroup.com/our-thinking/flagship-research/global-workforce-of-the-future-research-2026",
+        "summary": "The Zürich-based Adecco Group’s seventh annual Global Workforce of the Future survey, ‘People-powered performance’, covered 40,500 workers in 36 countries. Among workers whose employers involve them in redesigning work in response to AI, 96% say they are willing to adapt to changing environments, against 29% of those not involved; workers with well-integrated AI report saving 20% more time per day and are more likely to reinvest it in higher-value work. These are survey correlations from an employer-side source, not evidence that involvement causes the difference.",
+        "implications": "Don’t wait to be handed a redesigned role: propose how your own workflow should change, volunteer for redesign pilots, and write down where saved time should go, so you are shaping the change rather than absorbing it. When you assess an employer or team, ask whether people doing the work have a say in how it is redesigned — it is a strong signal of whether you will grow or just cope there.",
+        "tags": [
+          "workforce transformation",
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-18",
+    "stories": [
+      {
+        "title": "Indeed Hiring Lab and Glassdoor: 58% of Gen Z workers want a mentor, but only 25% have one through their employer",
+        "source": "Indeed Hiring Lab and Glassdoor Economic Research",
+        "url": "https://hiringlab.indeed.com/2026/11/18/gen-z-at-work/",
+        "summary": "Drawing on Glassdoor reviews and Indeed’s 2026 Workforce Insights Survey, the analysis finds a 33-point gap between US Gen Z non-students who want a mentor (58%) and those whose employer provides one (25%). Gen Z is the most optimistic generation about getting ahead over the next five years, yet 67% of employed Gen Z workers are open to a new job, and Gen Z is projected to outnumber boomers in management by 2027.",
+        "implications": "Don’t wait for a formal mentoring programme: name two or three people whose judgement you want to learn from and ask for a specific, bounded conversation. If you are a more experienced IC, offering to mentor someone earlier in their career is a fast way to build the leadership track record that management roles increasingly expect.",
+        "tags": [
+          "skills development",
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-17",
     "stories": [
       {
@@ -11,6 +45,30 @@
         "tags": [
           "skills development",
           "workforce transformation",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Employees welcome protected learning time at work, but say it fails without colleague acceptance and a guard against day-to-day pressure",
+        "source": "Frontiers in Organizational Psychology (Ulm University)",
+        "url": "https://www.frontiersin.org/journals/organizational-psychology/articles/10.3389/forgp.2026.1973611/full",
+        "summary": "Ulm University researchers interviewed 10 German-speaking employees about a hypothetical offer of one voluntary paid hour per week for self-directed learning. None rejected it and 9 of 10 expected personal development from it, but the most common concerns were the hour being eaten by day-to-day business (7 of 10), whether colleagues would accept it as real work rather than free time (8 named colleague acceptance as a deciding factor), and performance pressure. The authors stress the small, highly educated sample and the gap between saying and doing, and note that self-directed learning skill is a prerequisite for using such time well.",
+        "implications": "Don’t wait for an official learning-time policy: block a recurring slot yourself, decide in advance what you will learn in it, and tell your team when you are not to be disturbed so it reads as legitimate work. If your employer does offer learning time, the risks named here — the hour quietly disappearing into urgent tasks and colleagues seeing it as slacking — are the ones to plan around from the first week.",
+        "tags": [
+          "skills development",
+          "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "McLean & Company: career growth is the top reason people join an employer — and limited growth is the top job reason they leave",
+        "source": "McLean & Company",
+        "url": "https://www.prnewswire.com/news-releases/employees-join-for-growth-but-may-leave-without-it-new-hiring--exit-benchmark-reports-from-mclean--company-302942250.html",
+        "summary": "The Toronto-based HR research firm’s 2026 benchmarks found career opportunity was the top reason people applied for a role (52.5%) and accepted an offer (48.3%), while limited career advancement was the leading job-related reason for leaving (43.4%). New hires rated the hiring experience highest (94.4% positive) and clarity of performance expectations lowest (86.3%); the release gives no sample sizes, so treat the figures as indicative.",
+        "implications": "Within your first months in any role, ask your manager to spell out what good performance looks like and what the next step up would require — the area new hires rate weakest is the one you can fix by asking. If growth stalls, raise it as a specific request before treating leaving as the only option.",
+        "tags": [
+          "leadership and culture",
+          "skills development",
           "research and insights"
         ]
       }
@@ -29,6 +87,17 @@
           "research and insights",
           "workforce transformation",
           "leadership and culture"
+        ]
+      },
+      {
+        "title": "Gallup: AI is changing how people spend their time, but mostly in solo tasks, not in collaboration or meetings",
+        "source": "Gallup",
+        "url": "https://www.gallup.com/workplace/716585/ai-changing-employees-spend-time-work.aspx",
+        "summary": "Gallup’s Q3 2026 survey of 21,648 US employees (fielded 5–19 August) found frequent workplace AI use rose to 32%, and 88% of frequent users say it has changed how they spend their time — chiefly less time gathering information (52%) and writing or drafting (47%). Time spent collaborating with coworkers (78% no change) and in meetings (83% no change) has barely moved, and 65% of frequent users report no change in the mental effort their work takes.",
+        "implications": "Track where your own AI-freed time actually goes: if it only speeds up drafting and research, you are banking efficiency, not growth. The parts of work AI has not touched — collaboration, judgement in meetings, relationships — are where you should now deliberately invest the hours you get back.",
+        "tags": [
+          "workforce transformation",
+          "research and insights"
         ]
       }
     ]
