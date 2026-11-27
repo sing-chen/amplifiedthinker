@@ -77,9 +77,10 @@ check reports how many. The files stay out of this repo on purpose: they are unc
 summaries and the repo is public. Writing a file publishes nothing, the same as everything else on
 this page before step 5.
 
-### The weekly prep does steps 1 and 1a for you
+### The twice-weekly prep does steps 1 and 1a for you
 
-Every Monday at about 07:30 the `weekly-news-prep` scheduled task runs:
+Every Monday and Thursday at about 07:30 the `weekly-news-prep` scheduled task runs (Mondays only
+until 2026-11-27, when Thursday was added so stories reach the site sooner):
 
 ```bash
 npm run news:candidates -- "<path to news-digests>" --check-urls --json "<path to news-prep>/<date>.json"
@@ -92,6 +93,12 @@ story or another candidate. The task then does the parts a script cannot:
 - looks for the original publisher when the source is coverage of someone else's work
 - decides each look-alike flag
 - recommends keep or skip
+- leaves out stories you turned down in an earlier run
+
+Because each run reads 7 days, consecutive runs overlap. A story you were offered and didn't choose is
+not offered again. A story from a run you never answered is offered again, marked as such. That
+relies on each run recording your choice in its report as `Published <date>: <numbers>` or
+`Owner chose none`.
 
 It writes `news-prep/<date>.md` beside the digests, sends a notification and stops.
 

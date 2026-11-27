@@ -244,7 +244,7 @@ scripts/         lib/supabase.mjs — ⚠️ THE ONE PLACE A NODE SCRIPT LEARNS 
                  news-candidates.mjs (npm run news:candidates -- <folder>) - the weekly prep: a
                  week of digest files, repeats collapsed, already-published taken out against the
                  file AND prod, look-alike headlines flagged. READS ONLY. Run by the
-                 `weekly-news-prep` scheduled task (Mondays), which reports a shortlist and stops.
+                 `weekly-news-prep` scheduled task (Mondays and Thursdays), which reports a shortlist and stops.
                  ⚠️ If prod cannot be read it says PROD NOT CHECKED and exits 1, never "clean".
                  Its rules are shared, not copied: lib/digest.mjs (the digest file check) and
                  lib/news-match.mjs (normUrl/overlap, also used by verify-news-duplicates)
