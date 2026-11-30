@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-11-26",
+    "stories": [
+      {
+        "title": "Learning out of interest takes less mental effort than learning for money, a Sorbonne study finds",
+        "source": "Communications Psychology (Sorbonne University)",
+        "url": "https://www.nature.com/articles/s44271-026-00550-4",
+        "summary": "Sorbonne University researchers Jade Seguin and Mathias Pessiglione had volunteers memorise general-knowledge facts that varied in how interesting they were and in how much money correct recall paid. Interest and money both improved memory, but pupil measurements showed that, for the same gain in performance, interest required less effort than reward. The authors, publishing in Communications Psychology (31 October), argue that working from intrinsic motivation may ease the load on cognitive effort and help prevent fatigue and burnout.",
+        "implications": "When you have to learn something hard, look for the angle that genuinely interests you (a question you want answered, a problem you care about) rather than relying only on the deadline or the promotion to push you through. Notice which parts of your job drain you despite the rewards: that is useful evidence when you are choosing projects or a next role.",
+        "tags": [
+          "leadership and culture",
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "stories": [
+      {
+        "title": "Disliking AI doesn’t protect you from its influence: people who prefer human advisers still follow AI advice just as much",
+        "source": "Personality and Social Psychology Bulletin (City St George’s, University of London)",
+        "url": "https://doi.org/10.1177/01461672261506408",
+        "summary": "In three incentivised investment experiments with more than 1,250 participants, published in Personality and Social Psychology Bulletin, most people said they preferred a human adviser over an AI. Yet when given advice, they adjusted their decisions by about the same amount whether it came from AI or a human. Low trust in AI predicted a preference for humans but did not reduce reliance on AI advice.",
+        "implications": "Don’t treat your scepticism about AI as a safeguard: before reading an AI’s suggestion on a judgement call, write down your own answer and reasoning, then compare the two deliberately. This habit keeps your judgement in charge whatever your feelings about the tool.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "The quitting paradox: too few or too many workplace connections may both raise the risk of leaving",
+        "source": "Bocconi University",
+        "url": "https://phys.org/news/2026-11-workplace-reveal-paradox.html",
+        "summary": "Across two experiments (115 students and 850 US participants), five years of data on 298 professionals and records on about 500,000 US federal employees, Alessandro Iorio and Shad Morris find a U-shaped link between work contacts and quitting. Too few ties limit access to information, too many bring overload, and the risk is lowest in between. The field data support the pattern but do not by themselves establish causality.",
+        "implications": "Look at your own network before assuming that more networking is better. If you lack information, build a few ties that supply it; if everyone comes to you, treat slow replies, lapses in concentration and mistakes as overload signals, and redirect some requests or write answers down once in a shared place.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "stories": [
+      {
+        "title": "When work feels meaningful, fear of AI displacement is more likely to tip into workaholism and burnout",
+        "source": "Frontiers in Public Health (Gachon University, Chung-Ang University and Wannan Medical University)",
+        "url": "https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2026.1979902/full",
+        "summary": "A two-wave survey of 337 full-time ICT employees in China, a month apart, found that people who felt their jobs were threatened by AI reported more workaholism and later more emotional exhaustion, with workaholism carrying part of that link. Contrary to the usual view that meaningful work protects people, high job meaningfulness made the path stronger: the indirect effect on burnout was twice as large for people who found their work highly meaningful. The authors call a sudden escalation of overwork during digital change an early warning sign of burnout; the design is correlational and burnout was measured only as exhaustion.",
+        "implications": "If worry about AI is pushing you to work longer and harder — especially on work you care about — treat that surge as a warning sign, not proof of commitment, and set explicit limits on hours. Channel the anxiety into a concrete reskilling plan rather than sheer effort, because more hours on the same tasks do not lower your exposure.",
+        "tags": [
+          "leadership and culture",
+          "workforce transformation",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "The ‘enjoy-able effect’: enjoying an activity makes people rate their own skill higher, even when they perform worse",
+        "source": "Phys.org (Jake Teeny, Kellogg School of Management)",
+        "url": "https://phys.org/news/2026-11-enjoy-effect-fun-skilled.html",
+        "summary": "In a Journal of Marketing Research paper (online 5 November), Kellogg researchers show across six experiments, 100 everyday activities and archival data on roughly a million students that enjoying an activity inflates people’s self-rated ability, regardless of how well they actually do. In one experiment, people who learned vocabulary through jokes enjoyed it more and rated themselves more skilled, but scored worse on an objective quiz; in another, a more exciting game made players nearly three times as likely to choose harder levels without answering any more accurately.",
+        "implications": "Treat ‘I love doing this’ as a signal about motivation, not competence: for the skills you enjoy most, check yourself against an objective test, a work sample or blunt feedback before you claim expertise or take on a stretch assignment. Be especially sceptical of gamified learning apps that leave you feeling fluent.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "BCG Asia-Pacific survey: knowing your role in the AI strategy goes with more impact and more enjoyment, but also a heavier mental load",
+        "source": "BCG",
+        "url": "https://www.bcg.com/press/24november2026-asia-pacific-strategic-clarity-key-value-ai",
+        "summary": "In a survey of 6,349 employees in nine Asia-Pacific markets, only 20% have strong clarity about AI: knowing that it is a priority, understanding the strategy and their role in it, and knowing what to do with the time it saves. Among regular users, BCG associates strong clarity with a 22-point lift in the share reporting measurable business impact, against 4 points for access to tools. Of those with strong clarity, 76% enjoy work more and 47% report higher cognitive load, against 30% and 21% of those without; the data are self-reported and correlational, and come from a consultancy that advises on AI.",
+        "implications": "Ask your manager two specific questions: what is my role in our AI plan, and what should I do with the time it saves? Then track your mental load as well as your output, because enjoying the work more does not mean it is costing you less.",
+        "tags": [
+          "workforce transformation",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "stories": [
+      {
+        "title": "Wanting to look perfect to your manager can tip into overcommitment and workaholism, even under a supportive boss",
+        "source": "Adelaide University",
+        "url": "https://www.eurekalert.org/news-releases/1153139",
+        "summary": "Three survey studies of more than 700 service-sector employees in China and the UK found that people who strongly want to appear flawless to their manager tend to overcommit, and that overcommitment is linked to workaholism. Supportive, servant-style leadership can make this worse rather than better, because these employees respond to a good boss by hiding mistakes, concealing weaknesses and staying late to keep up the image. The authors separate this from classic perfectionism: the driver is how you want to be seen, not the standards you hold.",
+        "implications": "Notice whether your extra hours are aimed at the work or at your manager’s impression of you, and test it by naming one mistake or limit openly this week. Setting a boundary or saying no to a good manager is not a sign of low commitment, and treating it as one is the pattern that predicts burnout.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "The trouble with continuous personal growth: people build skills but lack the calm and adventure to renew themselves",
+        "source": "MIT Sloan Management Review (Lynda Gratton)",
+        "url": "https://sloanreview.mit.edu/article/the-trouble-with-continuous-personal-growth/",
+        "summary": "Drawing on a self-assessment taken by more than 550 people, Lynda Gratton finds that people rate themselves strong on mastery and knowing, but that building capability is not the same as renewal. Calm, the space to pause and reflect, was the weakest of her eight ‘threads’, while 73% said adventure, meaning exposure to unfamiliar roles and experiences, needs renewing. This is a column based on self-ratings, not a controlled study.",
+        "implications": "Ask yourself what you are doing only because you are already good at it, then pick one small unfamiliar experience, such as a project outside your field where you are not the expert. Protect a regular slot for reflection so that the experience turns into a change in practice.",
+        "tags": [
+          "skills development",
+          "leadership and culture"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-19",
     "stories": [
       {
