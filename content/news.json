@@ -1,5 +1,77 @@
 [
   {
+    "date": "2026-12-02",
+    "stories": [
+      {
+        "title": "WEF Future of Jobs Report 2027: curiosity, creative and analytical thinking are the skills that most widen the routes out of declining roles",
+        "source": "World Economic Forum",
+        "url": "https://www.weforum.org/publications/the-future-of-jobs-report-2027",
+        "summary": "Drawing on more than 1,500 employers across 55 economies, the WEF expects 40% of workers’ core skills to change by 2032 and says 64 in 100 workers will need training, up from 59 in 2025, with 14 unlikely to get it. AI literacy now tops employers’ core-skill list, but seven of the top ten are non-technical (resilience, analytical thinking, creativity, collaboration, curiosity, leadership), and growing roles combine three or more skill groups far more often than declining ones. Employers also report seeing skill erosion from AI (53%) while only 29% are acting on it.",
+        "implications": "Check whether your role mixes several skill groups or leans on one; if it is narrow, add an adjacent one (data, people, domain) rather than going deeper in a single lane. And since few employers are guarding against AI-driven skill erosion, decide for yourself which parts of your craft you will keep doing by hand so you don’t lose them.",
+        "tags": [
+          "skills development",
+          "research and insights",
+          "workforce transformation"
+        ],
+        "pinned": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "stories": [
+      {
+        "title": "The insider advantage: internal and sideways moves, especially across functions, pay off more than jumping ship",
+        "source": "Wharton Executive Education (Wharton@Work)",
+        "url": "https://executiveeducation.wharton.upenn.edu/thought-leadership/wharton-at-work/2026/12/the-insider-advantage/",
+        "summary": "Wharton’s Matthew Bidwell pulls together his research on careers built inside organizations: Wharton MBA alumni moved internally twice as often as externally, and a study of nearly 60,000 Finnish workers found internal moves were almost four times as likely to bring a promotion. In a health-care company, lateral movers matched to same-title, same-manager, same-rating peers were about 15% more likely to be promoted by year three and earned roughly 20% more by year five, with the gains concentrated in moves into a different function.",
+        "implications": "Before you look outside for your next step, map what is open inside your organization, including sideways moves into a function where you would have to learn unfamiliar work. If you are new somewhere, treat becoming an insider as real work: build cross-group relationships and learn the local context deliberately.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Gallup and Lumina: employers rank communication and critical thinking far above AI-tool skill in new hires, and say critical thinking is hardest to find",
+        "source": "Gallup",
+        "url": "https://news.gallup.com/poll/716915/changing-hiring-human-skills-valued.aspx",
+        "summary": "In a survey of 2,500 U.S. hiring decision-makers, 83% rate communication as very important in entry-level hires, followed by civil discourse (69%), critical thinking (68%) and adaptability (65%); the ability to use AI tools comes last at 30%. Critical thinking, which employers call central to using AI well, is the hardest skill to find (48% say so). Where AI has changed hiring, employers describe wanting people who can direct AI tools and verify their output.",
+        "implications": "When you show your work, make your reasoning visible: how you checked an AI answer, what you rejected and why. That is the evidence of critical thinking employers say is scarce, and it counts for more than listing the tools you use.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-11-30",
+    "stories": [
+      {
+        "title": "When AI advice helps your judgment, and when it only echoes what you already know",
+        "source": "arXiv (MIT)",
+        "url": "https://arxiv.org/abs/2611.05870",
+        "summary": "MIT researchers modelled how people combine their own judgment with AI advice, and show that a human–AI team can do worse than either alone when the person counts overlapping evidence twice. Tested against question-answering data, the model suggests people generally gave the AI too little weight where it would have helped. The underlying preprint estimates that calibrating trust would recover about 2.6 points of accuracy for GPT-4o, but almost nothing for a weaker model, Llama-3.1-8b.",
+        "implications": "Write down your own answer and reasons before you consult AI, then ask whether its reply adds evidence you lacked or only repeats yours. Agreement counts for less when both of you are drawing on the same information.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "More than 1 in 4 U.S. workers report frequent burnout, and weekly meaningful feedback halves the rate",
+        "source": "Gallup",
+        "url": "https://www.gallup.com/workplace/716780/workers-report-frequent-burnout.aspx",
+        "summary": "Gallup’s Q3 2026 survey of 21,648 U.S. workers found 29% of full-time employees feel burned out very often or always, with managers highest (32%) and individual contributors at 27%. Workplace experiences explained more of the variation in burnout than demographics or industry: employees who strongly agreed they had received meaningful feedback in the past week reported burnout at 15%, against 32% for those who had not.",
+        "implications": "Treat feedback as something you can ask for rather than wait for: set up a short weekly check-in where you ask one specific question about your work. If you are drifting toward burnout, notice whether you have gone weeks without a meaningful conversation about how you are doing, because that is one of the few levers within your reach.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-26",
     "stories": [
       {
@@ -77,6 +149,17 @@
         "implications": "Ask your manager two specific questions: what is my role in our AI plan, and what should I do with the time it saves? Then track your mental load as well as your output, because enjoying the work more does not mean it is costing you less.",
         "tags": [
           "workforce transformation",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Changing percentages into counts makes probability problems easier to reason through, whatever the diagram",
+        "source": "Judgment and Decision Making (Cambridge University Press)",
+        "url": "https://www.cambridge.org/core/journals/judgment-and-decision-making/article/frequency-effect-and-question-format-effect-in-bayesian-reasoning-and-their-robustness-across-different-visualizations/C7913E13D1AD7660315EC7B14E4882BD",
+        "summary": "In an experiment with 2,400 participants, each completing six tasks about updating a probability from new evidence, expressing information as natural frequencies rather than probabilities helped in all eight representations tested. For most frequency representations, asking for a proportion produced fewer correct answers than asking for a natural frequency. Participants were students and the visuals were given rather than taught, so workplace performance was not tested.",
+        "implications": "When a decision rests on a percentage, restate it as counts: ‘of 1,000 cases, how many are flagged, and how many of those are real?’ Use the same wording when you present risk to others.",
+        "tags": [
+          "skills development",
           "research and insights"
         ]
       }
@@ -640,8 +723,7 @@
         "tags": [
           "workforce transformation",
           "skills development"
-        ],
-        "pinned": true
+        ]
       },
       {
         "title": "Developing and Validating a Career Competency Framework for the Fourth Industrial Revolution",
