@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-04",
+    "stories": [
+      {
+        "title": "241 creativity researchers rank curiosity as the top resource for creative work, with tolerance of ambiguity at the centre of the network",
+        "source": "PLOS One",
+        "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362849",
+        "summary": "In a large expert-elicitation study, 241 creativity researchers rated 36 psychological resources for how much they matter to creativity. Curiosity, openness, divergent thinking, imagination and associative thinking were rated most relevant. A network analysis found tolerance of ambiguity and observation were the most central resources, linking many others, even though they were not the highest-rated on their own.",
+        "implications": "If you want to grow creatively, train the connecting habits, not just brainstorming: stay longer with open questions before closing them, and practise close observation of your work and users. Curiosity is the resource the experts rate highest, so protect time to follow questions that aren’t yet tied to a deliverable.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-03",
+    "stories": [
+      {
+        "title": "To keep your expertise, do some of your work without AI and check how well you do",
+        "source": "LSE Business Review (London School of Economics)",
+        "url": "https://blogs.lse.ac.uk/businessreview/2026/12/03/to-preserve-expertise-firms-must-make-time-for-work-without-ai/",
+        "summary": "Drawing on the EU-funded Up-Skill project, Banu Saatçi (University of Milan) argues that generative AI can lift measured output while expertise quietly erodes, and that experienced professionals are at risk too, not only newcomers: endoscopists who routinely used AI found fewer polyps when they later worked without it. Because AI-assisted output looks good whether or not anyone is learning, she proposes regularly measuring unaided performance, as airlines do with manual flying, and protecting time in which people attempt the work before AI steps in.",
+        "implications": "Pick one core task you now hand to AI and do it unaided every so often, then compare the result with your AI-assisted version; the gap tells you whether you are learning from the tool or losing the skill. When a task is part of how you become good at your job, attempt it first and bring AI in afterwards.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Work is being reorganised around AI agents, and the people who get the most out of them run several at once and turn routines into reusable ‘skills’",
+        "source": "Harvard Business Review",
+        "url": "https://hbr.org/2026/12/research-how-companies-are-organizing-work-around-agents",
+        "summary": "Researchers from OpenAI, Columbia, Wharton and other institutions studied agentic AI usage, with case studies from Cisco, Virgin Atlantic and Chatham Financial. The share of users delegating at least one task estimated at eight or more hours of human work rose from 1.6% to 13.2% in five months. Heavy adopters work differently: at OpenAI 89% ran several agents in parallel and 96% used reusable ‘skills’, against about 30% of users at other organisations. Because some authors work at an AI vendor, read it as one perspective among others.",
+        "implications": "The skill to build is moving from doing a task to specifying, delegating and reviewing it: practise writing down one recurring workflow of yours as clear instructions, checks and quality standards that someone or something else could follow. Then judge your work by how well you review delegated output, not just how fast you produce your own.",
+        "tags": [
+          "workforce transformation",
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "stories": [
       {
@@ -14,6 +58,18 @@
           "workforce transformation"
         ],
         "pinned": true
+      },
+      {
+        "title": "Employers advertise more training, but less of it for the jobs most exposed to AI",
+        "source": "Indeed Hiring Lab",
+        "url": "https://hiringlab.indeed.com/2026/12/02/world-economic-forum-future-of-jobs/",
+        "summary": "Indeed’s analysis of US job postings, published with the World Economic Forum, finds that the share mentioning on-the-job or paid training rose from about 3.2% in 2018 to roughly 8.0% by mid-2026. But postings for highly AI-exposed occupations mention training in only about 4% of cases, against about 10% for low-exposure roles, and WEF employers now expect 14 in 100 workers to miss the upskilling they need by 2032, up from 11.",
+        "implications": "If your role is highly exposed to AI, assume structured training will not arrive on its own: build your own learning plan, and when you weigh a job offer or internal move, ask specifically what training comes with it.",
+        "tags": [
+          "skills development",
+          "workforce transformation",
+          "research and insights"
+        ]
       }
     ]
   },
@@ -39,6 +95,51 @@
         "implications": "When you show your work, make your reasoning visible: how you checked an AI answer, what you rejected and why. That is the evidence of critical thinking employers say is scarce, and it counts for more than listing the tools you use.",
         "tags": [
           "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Brand-new kinds of work pay a premium that fades as the expertise spreads",
+        "source": "Annual Review of Economics",
+        "url": "https://www.annualreviews.org/content/journals/10.1146/annurev-economics-092325-041649",
+        "summary": "Research by David Autor, Caroline Chin, Anna Salomons and Bryan Seegmiller, published in the Annual Review of Economics, traced new job titles in US Census and survey data from 1940 to 2023: 18% of workers in 2011–2023 did jobs that did not exist before 1970. Workers in tech-driven roles that first appeared after 2000 earned 9% more than similar workers in established roles in the same field, but the premium shrank to 4% for roles that emerged in 1980–2000 and almost nothing for 1970s roles, because the advantage erodes as the expertise diffuses.",
+        "implications": "The pay-off from a new specialism is largest while few people have it, so look for the emerging sub-specialty next to your current role and build it early, rather than waiting until it is well established. Treat any frontier skill you hold as a wasting asset and plan your next one before its premium is gone.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Staying in a shrinking occupation costs years of slower pay growth, even if you keep your job",
+        "source": "Harvard Business School",
+        "url": "https://www.hbs.edu/faculty/Pages/item.aspx?num=69328",
+        "summary": "A working paper by Erling Barth, Maria Forthun Hoen, Sari Pekkala Kerr and William Kerr, tracking 2.4 million US workers, found that people in occupations that lost a quarter or more of their headcount between 2000 and 2020 earned 4.6% less over the next decade, about $56,000 cumulatively, even when they stayed employed. Workers who did change occupations tended not to move into the fastest-growing fields, and highly educated workers in slow-growing occupations were the exception, still out-earning others; Norway and Sweden showed similar earnings losses.",
+        "implications": "Check whether headcount in your occupation is growing or shrinking, not just whether your own job feels secure; the cost of a declining field shows up slowly in your pay rather than as a layoff. If it is shrinking, plan a move towards adjacent, growing work while you still have time to build the skills for it.",
+        "tags": [
+          "macro signals",
+          "skills development"
+        ]
+      },
+      {
+        "title": "The digital divide has moved beyond access: what separates people now is how deeply they use their tools",
+        "source": "Nature Communications",
+        "url": "https://www.nature.com/articles/s41467-026-78689-1",
+        "summary": "A Nature Communications paper by researchers from Wharton, Harvard Business School and Microsoft measured application use on 40 million Windows devices across more than 28,000 US ZIP codes, with separate indices for everyday tasks (email, documents, spreadsheets) and advanced tasks (coding, image processing). Usage gaps by location, income and education persisted even after controlling for broadband and computer ownership, and education was the steepest dividing line, more than twice as strong as income.",
+        "implications": "Having the tools is no longer the advantage; using them for harder work is. Look honestly at whether your own use stays at email-and-documents level, and pick one advanced capability, such as data analysis, scripting or visual work, to practise on real tasks this month.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "KPMG American Worker Survey: workers rank AI skill last of eight skills, while managers rate it far higher",
+        "source": "KPMG US",
+        "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html",
+        "summary": "KPMG’s latest American Worker Survey finds two-thirds of US workers now use AI several times a week, but fewer see a link to career opportunity: the share who think automation creates new opportunities fell from 72.6% to 57.5%, and manager communication about how to use AI fell 13.3 points. Workers rank communication, problem-solving and adaptability as the most important skills and AI last, while 63.7% of managers rate digital and AI skills as very important or essential, against 39.6% of non-managers.",
+        "implications": "Check whether your own development plan reflects how your manager judges you: if they value data fluency and AI more than you do, have one explicit conversation about which capabilities count in your next review. Don’t wait for guidance on AI that may not come; ask for it.",
+        "tags": [
+          "skills development",
+          "workforce transformation",
           "research and insights"
         ]
       }
