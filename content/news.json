@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-08",
+    "stories": [
+      {
+        "title": "Managers give women less credit for empathy when rating performance",
+        "source": "Journal of Organizational Behavior",
+        "url": "https://doi.org/10.1002/job.70116",
+        "summary": "Across two video-vignette experiments and a field study in which MBA students were rated by their real supervisors, emotional understanding predicted performance ratings much less strongly for women than for men. Supervisors who most believed women are ‘naturally’ empathetic were both less likely to notice a woman’s emotional understanding and less likely to count it as performance; the same stereotype did not affect how they rated men. The paper, by Shim, Seo and colleagues, appears in the Journal of Organizational Behavior.",
+        "implications": "If your contribution includes reading people, defusing conflict or understanding what your team needs, don’t assume your manager sees it as skill: describe it in terms of the decisions and results it produced, and put it in your self-review. If you rate others, ask yourself whether you are counting someone’s empathy as their work or as their personality.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "When teachers leaned on AI to prepare lessons, students lost motivation, and weaker teachers lost the most",
+        "source": "SSRN (Wharton)",
+        "url": "https://ssrn.com/abstract=7007339",
+        "summary": "A year-long field experiment across 14 Turkish middle and high schools (193 teachers, 2,816 students) by Alp Sungu, Angela Duckworth and Benjamin Lira gave half the teachers a GPT-based lesson-prep assistant. Students of AI-assisted teachers found classes less interesting, less enjoyable and less important, and their motivation fell, most of all where teachers used it heavily. Average test scores did not drop, but scores and confidence fell sharply for students of low-performing teachers, while high-performing teachers saw no harm; the authors attribute this to generic AI output replacing the teacher’s own voice.",
+        "implications": "If your work depends on people trusting and engaging with you (presenting, mentoring, writing for a team), notice where AI drafts are flattening your own voice, and keep the framing, examples and judgment visibly yours. The study suggests AI magnifies the skill you already have rather than replacing it, so keep building the underlying craft rather than treating the tool as a stand-in for it.",
+        "tags": [
+          "leadership and culture",
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-07",
+    "stories": [
+      {
+        "title": "Gratitude reinforces the kind of envy that drives self-improvement, while resentful envy lingers",
+        "source": "European Management Journal",
+        "url": "https://doi.org/10.1016/j.emj.2026.10.008",
+        "summary": "Researchers at Ritsumeikan University and the University of Tokyo surveyed 269 office workers in Japan who envied a coworker with a better relationship with their supervisor, twice a week apart (European Management Journal). Benign envy was linked to self-improvement, while malicious envy persisted more over the week and was linked to intentions such as withholding information or disrupting a coworker’s work. Expressing gratitude strengthened existing benign envy, but serenity did not, and the authors caution that gratitude is not a cure for every negative emotion.",
+        "implications": "When you feel envy of a colleague, treat it as information about what you want and ask what they do that you could learn from, which is the benign path the study links to self-improvement. Practising gratitude for what you do have can reinforce that path, but if the envy has turned resentful, look at the fairness or transparency problem behind it rather than trying to feel it away.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "stories": [
       {
@@ -289,6 +333,17 @@
         "tags": [
           "skills development",
           "leadership and culture"
+        ]
+      },
+      {
+        "title": "Ostracism is a workplace-wide issue: targets blame themselves, observers blame the target, and the cycle sustains itself",
+        "source": "University of Eastern Finland",
+        "url": "https://www.uef.fi/en/article/ostracism-is-a-workplace-wide-issue",
+        "summary": "A University of Eastern Finland study of 267 health care workers at two Finnish university hospitals, published in the Scandinavian Journal of Work and Organizational Psychology, compared how targets, observers and perpetrators explain workplace ostracism. Targets often blamed themselves, observers blamed the target for being different or not fitting in, and perpetrators justified the exclusion as self-defence or as normal; together these interpretations kept the exclusion going. The reasons given were often contradictory (talking too much or too little), pointing to unwritten norms, favouritism and cliques rather than anything the excluded person did.",
+        "implications": "If you are being left out, check before blaming yourself: contradictory ‘reasons’ are a sign you are running into a group norm, not a personal failing, and naming that can help you choose whether to act on it or move. If you are watching it happen, notice that your quiet explanation of why someone ‘doesn’t fit’ is part of what keeps it going, and a small act of inclusion breaks the loop.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
         ]
       }
     ]
