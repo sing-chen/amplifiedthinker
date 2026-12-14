@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-11",
+    "stories": [
+      {
+        "title": "Your most productive employee may be your most anxious: over-performing to hide anxiety keeps output high while health declines",
+        "source": "LSE Business Review",
+        "url": "https://blogs.lse.ac.uk/businessreview/2026/12/11/your-most-productive-employee-may-be-your-most-anxious/",
+        "summary": "Grace Lordan’s qualitative study in Social Science & Medicine interviewed 189 UK professionals between 2023 and 2025, 38 of them living with anxiety, depression or both. Almost none disclosed fully; the dominant coping strategy was ‘compensatory masking’, over-performing so that output stays high while health erodes, a productivity paradox that presenteeism estimates miss. How disclosure goes depends largely on the line manager, and its costs vary with race, class, neurotype and seniority.",
+        "implications": "If you notice yourself working harder mainly so no one sees you struggling, treat that as a warning sign rather than evidence you are coping. Before deciding whether to disclose, judge your own line manager’s track record with others, since the study finds that relationship, more than written policy, decides how disclosure lands.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-10",
+    "stories": [
+      {
+        "title": "A decade of team-conflict research: disagree directly, keep the intensity low, and be the circuit breaker",
+        "source": "Current Opinion in Psychology",
+        "url": "https://doi.org/10.1016/j.copsyc.2026.102468",
+        "summary": "A review led by Corinne Bendersky with Carnegie Mellon co-authors (Current Opinion in Psychology, doi:10.1016/j.copsyc.2026.102468) pulls together ten years of research that separates how direct a disagreement is from how intense it is. Direct, low-intensity disagreement, such as questioning an idea without attacking the person, tends to help groups solve problems, while forceful opposition and indirect forms like sarcasm, passive aggression or quiet subversion tend to escalate. The person objecting often believes they are having a rational discussion while the other person feels attacked, and a calm reply can stop an escalation cycle.",
+        "implications": "Next time you disagree in a meeting, say so openly but aim your challenge at the idea and keep your tone measured; resist the urge to go quiet and work around it later. When a colleague escalates, deliberately answer at a lower intensity than they did, because how forceful you sound to them may be very different from how you sound to yourself.",
+        "tags": [
+          "leadership and culture",
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "stories": [
       {
@@ -40,6 +73,29 @@
           "leadership and culture",
           "research and insights"
         ]
+      },
+      {
+        "title": "‘Invisibility anxiety’: remote employees who fear their effort goes unseen compensate by answering messages faster",
+        "source": "Harvard Business Review",
+        "url": "https://hbr.org/2026/12/the-invisible-anxiety-fueling-remote-employees-communication",
+        "summary": "Hui Liao (University of Maryland) and Yasha Spriha (Arizona State University) draw on their research, forthcoming in the Academy of Management Journal, to describe ‘invisibility anxiety’: the worry among remote workers that managers will overlook their ability and effort. Employees who feel it tend to compensate by replying to messages more quickly, using responsiveness as a stand-in for visible work. The authors argue that the real fix is for leaders to build systems that make remote work visible, rather than leaving each person to signal through speed.",
+        "implications": "If you work remotely, notice whether you answer pings instantly to prove you are working; that habit fragments the deep work your evaluation actually depends on. Make your output visible on purpose instead, with a short weekly note on what you shipped and decided, and agree response-time expectations with your manager.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "The ‘cybernetic teammate’: in a field experiment at P&G, one person with AI matched a two-person team and worked beyond their specialty",
+        "source": "Organization Science",
+        "url": "https://doi.org/10.1287/orsc.2025.20702",
+        "summary": "A randomized field experiment with 791 Procter & Gamble employees, now published in Organization Science (Dell’Acqua et al.), had individuals or two-person teams, with or without generative AI, develop real product proposals over a day. Individuals using AI matched the quality of human teams, AI-assisted teams were about three times as likely as solo workers without AI to produce top-10% ideas, and with AI, R&D and commercial staff proposed ideas outside their usual specialty. The authors stress that human judgment still mattered most in choosing and evaluating ideas.",
+        "implications": "Use AI deliberately to stretch into the adjacent function you don’t know well, such as the commercial case if you are technical or the technical feasibility if you are commercial, but keep the selection and evaluation of ideas as the step you own and get better at. That judgment, not idea volume, is where your value now concentrates.",
+        "tags": [
+          "skills development",
+          "workforce transformation",
+          "research and insights"
+        ]
       }
     ]
   },
@@ -52,6 +108,17 @@
         "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0362849",
         "summary": "In a large expert-elicitation study, 241 creativity researchers rated 36 psychological resources for how much they matter to creativity. Curiosity, openness, divergent thinking, imagination and associative thinking were rated most relevant. A network analysis found tolerance of ambiguity and observation were the most central resources, linking many others, even though they were not the highest-rated on their own.",
         "implications": "If you want to grow creatively, train the connecting habits, not just brainstorming: stay longer with open questions before closing them, and practise close observation of your work and users. Curiosity is the resource the experts rate highest, so protect time to follow questions that aren’t yet tied to a deliverable.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Want to sound more convincing? Admit you’re not sure, but hedge the right way",
+        "source": "Harvard Business School Working Knowledge",
+        "url": "https://www.library.hbs.edu/working-knowledge/want-to-sound-more-convincing-admit-that-youre-not-sure",
+        "summary": "Demi Oba (HBS), with Jonah Berger and Reihane Boghrati, analysed 4.7 million Amazon reviews and ran a survey of 704 people (Journal of Consumer Psychology, July 2026). Hedges that own the opinion (“I think”) or signal higher likelihood (“probably”) made claims more helpful and persuasive, and made the speaker seem more confident, not less. Well-chosen hedges can also soften the backlash when a prediction turns out wrong.",
+        "implications": "When you make a recommendation you aren’t certain of, don’t choose between false certainty and vague caveats: say “I think” and “probably” rather than “it seems” or “it could”. Review your next proposal or status update and swap impersonal, low-likelihood qualifiers for personal, calibrated ones.",
         "tags": [
           "skills development",
           "research and insights"
