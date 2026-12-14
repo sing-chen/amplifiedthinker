@@ -244,7 +244,9 @@ scripts/         lib/supabase.mjs — ⚠️ THE ONE PLACE A NODE SCRIPT LEARNS 
                  news-candidates.mjs (npm run news:candidates -- <folder>) - the weekly prep: a
                  week of digest files, repeats collapsed, already-published taken out against the
                  file AND prod, look-alike headlines flagged. READS ONLY. Run by the
-                 `weekly-news-prep` scheduled task (Mondays and Thursdays), which reports a shortlist and stops.
+                 `weekly-news-prep` scheduled task (Mondays and Thursdays 07:30), which reports a shortlist;
+                 its recommendation is published at 12:00 by `news-auto-publish` unless the owner
+                 replies first.
                  ⚠️ If prod cannot be read it says PROD NOT CHECKED and exits 1, never "clean".
                  Its rules are shared, not copied: lib/digest.mjs (the digest file check) and
                  lib/news-match.mjs (normUrl/overlap, also used by verify-news-duplicates)
@@ -646,7 +648,10 @@ conflicts:
   [supabase/README.md](supabase/README.md).
 - **`main` is unprotected on purpose.** `deploy.bat` pushes straight to it, so requiring PRs would
   turn every content fix into one. Solo repo.
-- Ask before committing, pushing, or deploying.
+- Ask before committing, pushing, or deploying. **One standing exception, since 2026-12-14:** the
+  `news-auto-publish` and `weekly-news-prep` scheduled tasks may write a news batch to prod and
+  commit and push exactly `content/news.json` plus its seed SQL to `main`, without asking. Nothing
+  else, and not in an interactive session. See `docs/adding-news.md`.
 - `deploy.bat "msg"` stages `public/` and `docs/`, builds, shows the diffstat, asks, then pushes.
   **Hardened 2026-08-22**, when a second long-lived branch made the old version dangerous: it was
   `git add .` + commit + push with no guards, so it swept up whatever was in the tree and pushed

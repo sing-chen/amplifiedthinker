@@ -100,12 +100,51 @@ not offered again. A story from a run you never answered is offered again, marke
 relies on each run recording your choice in its report as `Published <date>: <numbers>` or
 `Owner chose none`.
 
-It writes `news-prep/<date>.md` beside the digests, sends a notification and stops.
+It writes `news-prep/<date>.md` beside the digests, sends a notification and stops. If the database
+could not be read, the report says **PROD NOT CHECKED** rather than reporting no duplicates.
 
-**It publishes nothing and changes nothing.** Reply in that run with the numbers you want, and it
-follows `/add-news` from Step 0 with those stories as input, with every approval in it, including the
-explicit yes before the prod write. If the database could not be read, the report says
-**PROD NOT CHECKED** rather than reporting no duplicates.
+### Since 2026-12-14 its recommendation publishes itself at 12:00
+
+The owner decided this after four weeks. From 23 Nov to 14 Dec, six runs put 36 stories live, and
+in all six the owner published exactly what the prep recommended. The one fault that reached the
+site was in a summary: on 30 Nov two summaries were corrected 18 minutes after going live (`35ddc14`),
+one because it overstated a finding.
+
+How it works:
+
+1. **07:30, `weekly-news-prep`.** It works as described above, then writes one more line into its
+   report: `Auto-publish at 12:00: <numbers>`, with any replacement links. The notification says
+   which stories go live at noon.
+2. **Before 12:00, you can reply in that run** with different numbers, `none`, or `hold`. It records
+   the reply in the report first (`Owner choice …`, `Owner chose none`, `Owner: hold`). Choosing
+   numbers publishes them straight away, and that reply counts as the yes.
+3. **12:00, `news-auto-publish`.** It stops if today's report is missing, already has an owner line
+   or a `Published` line, or says `none`. Otherwise it writes `Auto-publish started` into the report,
+   so a late reply is not acted on twice. Then it:
+   - checks the repo is clean on `main` and pulls
+   - checks every story against its source page. A figure the source states differently is
+     corrected. A claim the source does not support, or a page that cannot be read, drops that
+     story. Nothing is reworded. This check is aimed at the 30 Nov fault.
+   - follows `/add-news` from Step 0
+   - writes to prod through the Supabase connector without asking
+   - commits and pushes exactly `content/news.json` and the seed SQL
+   - runs `verify:news-live`
+
+   Only after `LIVE:` does it write `Published <date>: <numbers>`, which is the line the next prep
+   reads to know what was turned down. Every outcome sends a notification, including "nothing
+   published".
+
+⚠️ **The standing approval is narrow, and it belongs to these two tasks only.** It covers the batch's
+prod insert, and committing and pushing those two files to `main`. It does not cover:
+- deletes, archives or merges
+- a Featured pin
+- `pull:news --write`
+- any other file
+- an interactive `/add-news` run, which still asks before every prod write and every commit
+
+⚠️ **A missed noon run publishes nothing, and that is by design.** If the app is closed at 12:00 and
+the task runs late on another day, it finds no report for that day and stops. The next prep offers
+those stories again, because the earlier report has no `Published` line.
 
 **Ask for a shortlist rather than accepting all of them.** Most stories in a digest are worth
 reading once; the News page is for the ones worth more than that.

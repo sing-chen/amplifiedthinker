@@ -224,6 +224,12 @@ whole command is arranged around.
    - ⚠️ **Writing to the live database is outward-facing.** Tell the user the project, the row count and
      the file, and **wait for a clear yes** before running anything. Approval for an earlier batch does
      not carry over.
+     **The one exception is the news scheduled tasks** (since 2026-12-14). When this command is run
+     by `news-auto-publish` for the 07:30 prep's recommended batch, or by `weekly-news-prep` after the
+     owner replied with numbers, that is the yes for this batch's insert and for committing and pushing
+     `content/news.json` and its seed SQL in Step 6. It covers nothing else: no deletes, archives or
+     merges, no Featured pin, no other file. An interactive run of this command still asks every time.
+     See "Since 2026-12-14 its recommendation publishes itself" in `docs/adding-news.md`.
    - Run the file's statements verbatim (the `insert … on conflict` and the `update … merged_into`
      cleanup; the comments can go). The result comes back as `[]`, which proves nothing, so then run a
      check of your own: the `count(*)` for the dates (it must match the row count the generator
