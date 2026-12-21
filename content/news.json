@@ -1,5 +1,69 @@
 [
   {
+    "date": "2026-12-20",
+    "stories": [
+      {
+        "title": "Gallup: managers think they communicate priorities far better than their employees do",
+        "source": "Gallup",
+        "url": "https://www.gallup.com/workplace/717773/communicate-less-think.aspx",
+        "summary": "In a Q3 2026 survey of 21,648 U.S. workers, managers rated themselves more favourably than employees rated their managers on all five management practices measured. The widest gaps were on priorities: 41% of managers strongly agree they help set work priorities, against 19% of employees, and 44% of managers versus 26% of employees strongly agree the manager communicates company priorities clearly. Gallup notes that managers were not matched with their own direct reports, so the gap is a broad indication.",
+        "implications": "Don’t assume your manager knows that your priorities are unclear: they probably believe they have already explained them. Bring a short ranked list of what you think matters most to your next one-to-one and ask them to confirm or reorder it.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "stories": [
+      {
+        "title": "Too much passion? On your most fired-up days, you over-invest in the tasks you love and neglect the ones that matter most",
+        "source": "Organization Science (INFORMS)",
+        "url": "https://pubsonline.informs.org/doi/10.1287/orsc.2024.19447",
+        "summary": "Researchers from Harvard Business School, Penn State and Beijing Jiaotong University tracked 792 nurses over 7,810 workdays, with supervisor-rated performance, and ran two pre-registered experiments. On days when passion ran especially high, people fixated on the tasks they cared about most and kept investing in them after other duties had become more important, which lowered that day’s performance. Generally passionate workers still performed better overall, but they paid a steeper price on their peak-passion days, so the returns to passion diminish at the top.",
+        "implications": "On the days you feel most energised by a piece of work, pause to check your whole task list against what is actually most important today, not just what you most enjoy. Treat passion as fuel to direct, not a compass to follow.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "stories": [
+      {
+        "title": "Procrastination, modelled: perfectionism makes you delay more if you live in the present, and helps if you can picture the finished result",
+        "source": "New York University (news release on EurekAlert!)",
+        "url": "https://www.eurekalert.org/news-releases/1155516",
+        "summary": "NYU researchers published a mathematical model in Psychological Review that treats procrastination as a series of daily choices between effortful progress and a more enjoyable alternative. The model reproduces familiar patterns such as starting late, a last-minute rush or giving up, from a few factors: effort, the size and distance of the payoff, how strongly you favour immediate rewards, how tempting the alternative is, and how high your standards are. It reconciles conflicting earlier findings on perfectionism: for people who discount the future steeply, perfectionism makes procrastination worse because half-finished work feels worthless, while for future-focused people it helps them start early.",
+        "implications": "If you are a perfectionist who keeps putting off a big piece of work, break it up with your own interim deadlines and small rewards for finished sections, such as a draft shared, a module done or a section closed, so progress pays off before the final result. Notice which kind of perfectionist you are: if the imperfect middle stalls you, make the middle rewarding rather than waiting for motivation.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-16",
+    "stories": [
+      {
+        "title": "OECD: short, flexible, employer-funded training in leadership, teamwork and project management carries the largest wage premiums",
+        "source": "OECD",
+        "url": "https://www.oecd.org/en/publications/returns-to-skills-and-training_e3adbf54-en.html",
+        "summary": "Using the 2022–23 Survey of Adult Skills across 31 countries, the OECD finds that literacy, numeracy and problem-solving skills remain strong predictors of employment and wages, and that skills pay across a wider range of jobs than years of education do. Among adult learning, non-formal training is linked to the largest wage premiums, especially training in teamwork, leadership and project management; online, short and recurring formats did as well as longer traditional programmes. Employer-funded training during working hours was associated with stronger outcomes, while certification added little value. The findings are correlational.",
+        "implications": "When you choose your next course, favour short, practical training in leading, collaborating and running projects, and ask your employer to fund it and fit it into work time, rather than chasing a certificate for its own sake. Keep your core reasoning skills sharp, because they pay across almost every kind of job.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "stories": [
       {
@@ -8,6 +72,18 @@
         "url": "https://link.springer.com/article/10.1038/s44271-026-00546-0",
         "summary": "Kelly Kirkland and colleagues developed a measure of “moral defensiveness”, the tendency to feel personally threatened when others disagree, and tested it on more than 10,000 people in 44 countries (Communications Psychology). People who scored high were less willing to work alongside or help someone who disagrees, and more likely to gossip about them or avoid them. The researchers say this is different from caring deeply about an issue, and scores were higher on average in countries with lower food security, shorter life expectancy and weaker democratic institutions. The highest averages were in China, India and the UAE, the lowest in Ireland, Japan and Norway.",
         "implications": "The next time a colleague’s view gets under your skin, ask whether you disagree with the idea or feel threatened by it. You can keep a strong conviction and still hear someone out, and the ability to work with people you disagree with is worth building on purpose, especially when things feel uncertain.",
+        "tags": [
+          "skills development",
+          "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "You learn to lead by asking the right colleagues for advice: informal leadership effectiveness grows through who you seek out",
+        "source": "Journal of Occupational and Organizational Psychology (Wiley)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1111/joop.70183",
+        "summary": "Researchers at Aarhus, Durham and Exeter followed the advice network of a consulting firm across three waves to study employees who lead informally, without a formal title. People tended to seek advice from colleagues who led more effectively than they did, their own leadership effectiveness then rose, and there was partial evidence that they went on to pick even more effective advisors. Leadership capability developed through the advice network itself, with people both seeking advice and being sought out.",
+        "implications": "If you want to lead without a title, be deliberate about whose advice you seek: pick colleagues who are visibly good at mobilising others, then upgrade your advisors as you grow. Make yourself available as an advisor too, because being sought out is part of the same learning loop.",
         "tags": [
           "skills development",
           "leadership and culture",
@@ -27,6 +103,34 @@
         "implications": "Being too tired is the most common reason to cancel plans, but this suggests it is the wrong call. On a draining week, treat a coffee or meal with someone you’re close to as recovery, not as one more task, and notice that online contact does not do the same job.",
         "tags": [
           "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Learning to think creatively: creativity is built by how you explore, connect and compress what you know, plus learning to judge your own ideas",
+        "source": "Trends in Cognitive Sciences (Cell Press)",
+        "url": "https://www.cell.com/trends/cognitive-sciences/abstract/S1364-6613(26)00282-2",
+        "summary": "A review by researchers at Penn State, Technion and the University of Graz brings together recent cognitive and neuroscience evidence on how people learn to be creative. It describes three learning mechanisms behind flexible knowledge: curiosity-driven exploration, connecting new knowledge to what you already know, and compressing knowledge into abstract structures that transfer to new contexts. A second skill is metacognitive: learning strategies for searching memory and getting feedback that sharpens how accurately you evaluate your own ideas. The authors note that encoding for creativity differs from encoding for recall, because creative recombination favours abstracted structure over detail.",
+        "implications": "When you learn something new, don’t stop at remembering the details: ask what general pattern it shares with things you already know, and write that pattern down so you can carry it into other problems. Then practise judging your ideas by comparing your early ratings with how they actually turned out, because the review suggests idea-evaluation is a skill you can train, not a fixed talent.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "stories": [
+      {
+        "title": "Curious employees get more creative value from generative AI, especially those with more knowledge to interpret what it produces",
+        "source": "The Journal of Creative Behavior (Wiley)",
+        "url": "https://onlinelibrary.wiley.com/doi/10.1002/jocb.70155",
+        "summary": "Interviews and a three-wave field study of 363 employees and 127 supervisors in five Chinese companies found that interest-driven curiosity predicted inspiration from working with generative AI, and that inspiration in turn predicted supervisor-rated creativity and thriving at work. The inspiration typically emerged through repeated cycles of prompting, interpreting and revising rather than from a single output. The effect was stronger for employees with more education, which the authors read as more interpretive resources for evaluating and building on AI-generated novelty.",
+        "implications": "Treat AI output as raw material to interrogate rather than an answer to accept: go through several rounds of prompting, questioning and reworking, and follow the threads that genuinely interest you. The creative payoff depends on the knowledge you bring to judge what it produces, so keep deepening your domain expertise rather than letting the tool stand in for it.",
+        "tags": [
+          "skills development",
+          "workforce transformation",
           "research and insights"
         ]
       }
@@ -60,6 +164,17 @@
         "tags": [
           "leadership and culture",
           "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Chasing a rival boosts your own numbers but quietly costs your team",
+        "source": "Organization Science (INFORMS)",
+        "url": "https://doi.org/10.1287/orsc.2024.18649",
+        "summary": "Using about 35,000 player-game observations across 23 NBA seasons, researchers from ESMT Berlin, the University of Amsterdam and Wharton found that players facing a personal rival scored about 5% more while their team’s net rating with them on court fell by nearly a third. Rivalry redirected effort toward visible wins: riskier, low-percentage attempts, and teams leaning on and deferring to the rivalrous player. The authors argue the same dynamic shows up in sales, consulting and other jobs where visible output is rewarded.",
+        "implications": "If you notice you’re measuring yourself against one particular colleague, check whether it is pushing you toward work that gets noticed at the expense of less visible work that actually helps your team. Ask your manager which of your metrics reflect real contribution, and steer your effort there.",
+        "tags": [
+          "leadership and culture",
           "research and insights"
         ]
       }
