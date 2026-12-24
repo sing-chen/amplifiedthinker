@@ -1,5 +1,38 @@
 [
   {
+    "date": "2026-12-22",
+    "stories": [
+      {
+        "title": "UK State of Sales 2026: teams whose managers coach regularly hit target far more often, while AI agents made no difference",
+        "source": "Warwick Business School (Sales Excellence Hub)",
+        "url": "https://www.wbs.ac.uk/news/why-coaching-not-ai-could-be-the-key-to-hitting-sales-targets/",
+        "summary": "The 2026 UK State of Sales report from Warwick Business School’s Sales Excellence Hub looked for the first time at what separates teams that hit target from those that miss. Where managers coach regularly, 67% of respondents say their organisation hits target, against 38% where they do not. Staff who feel supported with stress and workload are 1.8 times more likely to be on a target-hitting team. AI agents made no difference to results, but people who rated their AI tools as well integrated were 1.6 times more likely to hit target.",
+        "implications": "If you are not getting regular coaching, ask for it explicitly, or find a peer or mentor who will review your work with you each month. It is one of the clearest differences between teams that perform and teams that don’t. Judge a new AI tool by whether it fits your actual workflow, not by how advanced it is.",
+        "tags": [
+          "leadership and culture",
+          "skills development",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "stories": [
+      {
+        "title": "Uneven wellbeing between colleagues, not just low average wellbeing, predicts weaker commitment, more conflict and lower performance",
+        "source": "The International Journal of Human Resource Management (University of East Anglia and University of Kassel)",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/09585192.2026.2777699",
+        "summary": "Kevin Daniels and Sandra Ohly analysed survey data from 763 UK workplaces and more than 12,300 employees and managers. Workplaces where wellbeing was spread unevenly among staff had lower productivity and financial performance, weaker commitment, and more grievances and disciplinary cases, whatever the average level of wellbeing. Lower commitment explained much of the link, and the authors suggest employees watch how the least well-off colleagues are treated as a sign of whether the employer cares.",
+        "implications": "When you judge whether a team or employer is a good place to grow, look past how you are doing and notice how the most stretched or least supported colleagues are treated. A wide gap is an early sign that commitment and cooperation will erode around you, and backing struggling peers also protects your own environment.",
+        "tags": [
+          "leadership and culture",
+          "research and insights"
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "stories": [
       {
@@ -26,6 +59,17 @@
         "implications": "On the days you feel most energised by a piece of work, pause to check your whole task list against what is actually most important today, not just what you most enjoy. Treat passion as fuel to direct, not a compass to follow.",
         "tags": [
           "leadership and culture",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "ILO: places where employers want analytical, writing and project-management skills gain the most jobs from new technology, while places that ask mainly for AI and machine-learning skills do not",
+        "source": "International Labour Organization",
+        "url": "https://www.ilo.org/resource/news/tech-skills-alone-are-not-enough-job-growth-ilo-finds",
+        "summary": "ILO Working Paper 186 covers 1,015 subnational areas in 69 countries. Where employers more often asked for cognitive skills (analytical reasoning, problem solving), digital literacy, writing, finance and project management, exposure to 40 emerging digital technologies brought larger employment gains. Where they mainly sought advanced technical skills such as machine learning and AI, the gains were weaker or inconsistent. The ILO concludes that no single skill set guarantees adaptation, and that specific skills matter beyond formal education.",
+        "implications": "If your development plan is mostly about learning the newest technical tool, balance it with the skills this study found protect jobs: structuring a problem, writing clearly and running a project end to end. Look at your last few months of learning and ask which of these it actually built.",
+        "tags": [
+          "skills development",
           "research and insights"
         ]
       }
@@ -56,6 +100,17 @@
         "url": "https://www.oecd.org/en/publications/returns-to-skills-and-training_e3adbf54-en.html",
         "summary": "Using the 2022–23 Survey of Adult Skills across 31 countries, the OECD finds that literacy, numeracy and problem-solving skills remain strong predictors of employment and wages, and that skills pay across a wider range of jobs than years of education do. Among adult learning, non-formal training is linked to the largest wage premiums, especially training in teamwork, leadership and project management; online, short and recurring formats did as well as longer traditional programmes. Employer-funded training during working hours was associated with stronger outcomes, while certification added little value. The findings are correlational.",
         "implications": "When you choose your next course, favour short, practical training in leading, collaborating and running projects, and ask your employer to fund it and fit it into work time, rather than chasing a certificate for its own sake. Keep your core reasoning skills sharp, because they pay across almost every kind of job.",
+        "tags": [
+          "skills development",
+          "research and insights"
+        ]
+      },
+      {
+        "title": "Microsoft’s New Future of Work Report 2026: AI can quietly erode the skills it helps you perform, unless you use it in ways that keep you thinking",
+        "source": "Microsoft (New Future of Work Report 2026)",
+        "url": "https://microsoft.github.io/nfw-reader/reports/2026/",
+        "summary": "Microsoft’s annual synthesis of research on AI and work looks at individuals, teams, organizations and society. On skills, the evidence is mixed. Junior patent lawyers did better work with AI but showed no average gain once the tool was removed, and developers who learned a new library with AI scored 4.15 points lower on a 27-point mastery quiz. But workers whose AI tool made them clarify goals and break down tasks wrote better, kept the advantage after the prompts were removed, and remembered more of their work three days later. One study in the report also finds a substantial decrease in junior hiring for technical roles after firms adopted an AI coding assistant.",
+        "implications": "When you use AI to learn something new, make it work you: state your goal, break the task down yourself, and check the assumptions in its plan before you accept it. Doing it for you is faster today, but it costs you the judgment you will need when the tool is wrong or unavailable.",
         "tags": [
           "skills development",
           "research and insights"
